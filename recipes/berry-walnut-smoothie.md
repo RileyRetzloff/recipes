@@ -1,16 +1,16 @@
 ---
-title: berry walnut smoothie
+title: berry nut smoothie
 author: Riley Retzloff
 created: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-03
 ---
 
-- 150g mixed berries (i use Kirkland -- blueberries, raspberries, and blackberries)
-- 60g walnuts
+- 160g mixed berries (i use Kirkland -- blueberries, raspberries, and blackberries)
+- 60g walnuts/macadamia nuts
 - 150g plain whole yogurt
-- 15g maple syrup
-- 0.5s squirt liquid splenda
+- 20g maple syrup
+- 0.75s squirt liquid splenda
 - pinch of salt
-- a little water, probably ~120g
+- ~85g warm water (+/- 5g)
 
-blend in vitamix. work up to highest speed and run for 30s.
+blend in vitamix. work up to highest speed and run for 30-60s.
